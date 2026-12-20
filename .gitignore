@@ -1,0 +1,14 @@
+# build
+bin/
+obj/
+.vs/
+*.user
+
+# lozinka i podešavanja - NIKAD na GitHub
+appsettings.json
+
+# podaci firme - ne idu na GitHub
+*.xlsx
+*.csv
+*.txt
+!README.md
